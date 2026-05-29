@@ -17,6 +17,8 @@
             <RowDefinition Height="Auto"/>
             <!-- Barra 1 -->
             <RowDefinition Height="Auto"/>
+            <!-- Status -->
+            <RowDefinition Height="Auto"/>
             <!-- Texto 2 -->
             <RowDefinition Height="Auto"/>
             <!-- Barra 2 -->
@@ -38,14 +40,22 @@
                      HorizontalAlignment="Center"
                      Margin="0,5,0,0" />
 
-        <!-- Texto da extração -->
         <TextBlock Grid.Row="2"
+                   Name="statusText"
+                   Text="Preparando atualização..."
+                   HorizontalAlignment="Center"
+                   TextAlignment="Center"
+                   Margin="30,16,30,0"
+                   TextWrapping="Wrap" />
+
+        <!-- Texto da extração -->
+        <TextBlock Grid.Row="3"
                    Text="Extraindo arquivos..."
                    HorizontalAlignment="Center"
                    Margin="0,20,0,0" />
 
         <!-- Barra de progresso da extração -->
-        <ProgressBar Grid.Row="3"
+        <ProgressBar Grid.Row="4"
                      Name="progressExtraction"
                      Height="25"
                      Width="300"
